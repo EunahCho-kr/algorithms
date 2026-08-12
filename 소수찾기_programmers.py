@@ -35,7 +35,7 @@ def find_pn(num: int) -> int:
     if num <= 1: # 0 or 1 -> 소수 아님
         return 0
     
-    for d in range(2, num): # 2 ~ (자기자신 - 1) 중 나눠지는 값 있으면 0, 아니면 1
+    for d in range(2, num): # 2 ~ (자기자신 - 1) 중 나눠지는 값 있으면 0, 아니면 1 => root(num)까지만 나눠봐도됨 // num ** 0.5
         if num % d == 0:
             return 0
     return 1
